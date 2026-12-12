@@ -47,7 +47,8 @@ jobs:
             n=$((n+1))
             echo "第 $n 轮 $(date -u +%FT%TZ)"
             node scripts/watch.js || echo "本轮抓取失败，继续"
-            git add feed
+            node scripts/ah-tick.js || echo "拍卖行采样失败，继续"
+            git add feed ah
             if ! git diff --cached --quiet; then
               git commit -m "feed: $(date -u +%FT%TZ)"
               git push || echo "push 失败"
