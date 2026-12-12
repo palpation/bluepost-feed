@@ -1,7 +1,14 @@
 name: bluepost-watch
 
-# 每 30 分钟跑一次（整点、半点）。GitHub 的定时任务通常延迟 5~20 分钟，不影响用途。
-# 2026-12-12 17:13 换触发：原为 '7,37 * * * *'，建仓后 7 小时一个时点都没触发，改成最标准写法并加 push 触发，等于重新登记一次。
+# 抓暴雪官方论坛的蓝帖，供本机在关机时也能对照（feed/latest.json 的 generatedAtUtc 就是心跳）。
+#
+# 触发（2026-12-12 17:50 换过一次）：
+#   - schedule：建仓后 7 小时、14 个时点一个都没触发，保留但不依赖它
+#   - push：任何提交都验一次，证明仓库的触发器是活的
+#   - workflow_dispatch：手动
+#   - 接力：一次运行挂 5.5 小时、每 30 分钟抓一轮，结束时用 PAT 再点自己一棒。
+#           链条完全不依赖 GitHub 的 cron。PAT 存在 secret ACTIONS_PAT（90 天有效，到期前要换）。
+
 on:
   schedule:
     - cron: '*/30 * * * *'
@@ -11,7 +18,9 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
+# 同一组只跑一个，后来的排队（pending 只留一个），链条因此不会自己叠起来
 concurrency:
   group: bluepost-watch
   cancel-in-progress: false
@@ -19,21 +28,43 @@ concurrency:
 jobs:
   poll:
     runs-on: ubuntu-latest
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: 抓官方蓝帖
-        run: node scripts/watch.js
-      - name: 把新增写回仓库
+
+      - name: 每 30 分钟抓一轮（共 5.5 小时）
+        env:
+          LOOP_MIN: '330'
         run: |
           git config user.name "ventureco-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add feed
-          if git diff --cached --quiet; then
-            echo "没有新帖，不提交"
-          else
-            git commit -m "feed: $(date -u +%FT%TZ)"
-            git push
-          fi
+          end=$((SECONDS + LOOP_MIN*60))
+          n=0
+          while :; do
+            n=$((n+1))
+            echo "第 $n 轮 $(date -u +%FT%TZ)"
+            node scripts/watch.js || echo "本轮抓取失败，继续"
+            git add feed
+            if ! git diff --cached --quiet; then
+              git commit -m "feed: $(date -u +%FT%TZ)"
+              git push || echo "push 失败"
+            fi
+            if [ $SECONDS -ge $end ]; then break; fi
+            sleep 1800
+          done
+
+      - name: 接力下一棒
+        env:
+          PAT: ${{ secrets.ACTIONS_PAT }}
+        run: |
+          if [ -z "$PAT" ]; then echo "没有 ACTIONS_PAT，接力不了"; exit 0; fi
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST \
+            -H "Authorization: token $PAT" \
+            -H "Accept: application/vnd.github+json" \
+            -H "Content-Type: application/json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/watch.yml/dispatches" \
+            -d '{"ref":"main"}')
+          echo "接力 HTTP $code"
