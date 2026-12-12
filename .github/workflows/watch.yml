@@ -1,13 +1,20 @@
 name: bluepost-watch
 
-# 每 30 分钟跑一次。GitHub 的定时任务会有 5~20 分钟延迟，这是常态，不影响用途。
+# 每 30 分钟跑一次（整点、半点）。GitHub 的定时任务通常延迟 5~20 分钟，不影响用途。
+# 2026-12-12 17:13 换触发：原为 '7,37 * * * *'，建仓后 7 小时一个时点都没触发，改成最标准写法并加 push 触发，等于重新登记一次。
 on:
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '*/30 * * * *'
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: bluepost-watch
+  cancel-in-progress: false
 
 jobs:
   poll:
