@@ -1,7 +1,7 @@
 {
- "generatedAtUtc": "2026-12-14T17:41:43.539Z",
- "generatedAtBj": "2026-12-15 01:41",
- "newThisRun": 0,
+ "generatedAtUtc": "2026-12-14T18:11:45.747Z",
+ "generatedAtBj": "2026-12-15 02:11",
+ "newThisRun": 7,
  "items": [
   {
    "id": 2447984,
@@ -346,20 +346,20 @@
    "level": ""
   },
   {
-   "id": 2390465,
-   "title": "Thank You For Testing the WoW Forever Beta",
-   "url": "https://us.forums.blizzard.com/en/wow/t/thank-you-for-testing-the-wow-forever-beta/2390465",
-   "publishedUtc": "2026-10-23T17:00:41.558Z",
-   "publishedBj": "2026-10-24 01:00",
+   "id": 2389633,
+   "title": "The WoW Forever Beta Celebration is Underway",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-beta-celebration-is-underway/2389633",
+   "publishedUtc": "2026-10-22T17:00:00.000Z",
+   "publishedBj": "2026-10-23 01:00",
    "by": "Kaivax",
    "level": ""
   },
   {
-   "id": 2389801,
-   "title": "Beta Realm Restart Today At 2:00 p.m. PDT",
-   "url": "https://us.forums.blizzard.com/en/wow/t/beta-realm-restart-today-at-200-pm-pdt/2389801",
-   "publishedUtc": "2026-10-22T20:19:58.225Z",
-   "publishedBj": "2026-10-23 04:19",
+   "id": 2389565,
+   "title": "The WoW: Forever Podcast: Episode 5 - End of Beta Special",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-5-end-of-beta-special/2389565",
+   "publishedUtc": "2026-10-22T16:21:16.122Z",
+   "publishedBj": "2026-10-23 00:21",
    "by": "Kaivax",
    "level": ""
   }
