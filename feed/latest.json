@@ -1,8 +1,17 @@
 {
- "generatedAtUtc": "2026-12-15T03:12:54.467Z",
- "generatedAtBj": "2026-12-15 11:12",
- "newThisRun": 0,
+ "generatedAtUtc": "2026-12-15T03:42:57.718Z",
+ "generatedAtBj": "2026-12-15 11:42",
+ "newThisRun": 1,
  "items": [
+  {
+   "id": 2450860,
+   "title": "Is PvP Gear going to be updated as well?",
+   "url": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860",
+   "publishedUtc": "2026-12-15T00:43:23.091Z",
+   "publishedBj": "2026-12-15 08:43",
+   "by": "Kaivax",
+   "level": "C"
+  },
   {
    "id": 2450837,
    "title": "Fury of the Sunwell PTR Testing is now Underway",
@@ -353,15 +362,6 @@
    "publishedBj": "2026-11-08 00:47",
    "by": "Kaivax",
    "level": ""
-  },
-  {
-   "id": 2404092,
-   "title": "Class Tuning Incoming - November 10",
-   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-november-10/2404092",
-   "publishedUtc": "2026-11-06T21:11:38.993Z",
-   "publishedBj": "2026-11-07 05:11",
-   "by": "Kaivax",
-   "level": "C"
   }
  ]
 }
