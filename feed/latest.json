@@ -1,8 +1,35 @@
 {
- "generatedAtUtc": "2026-12-14T23:42:31.408Z",
- "generatedAtBj": "2026-12-15 07:42",
- "newThisRun": 0,
+ "generatedAtUtc": "2026-12-15T00:12:34.265Z",
+ "generatedAtBj": "2026-12-15 08:12",
+ "newThisRun": 3,
  "items": [
+  {
+   "id": 2450837,
+   "title": "Fury of the Sunwell PTR Testing is now Underway",
+   "url": "https://us.forums.blizzard.com/en/wow/t/fury-of-the-sunwell-ptr-testing-is-now-underway/2450837",
+   "publishedUtc": "2026-12-15T00:07:21.058Z",
+   "publishedBj": "2026-12-15 08:07",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2450836,
+   "title": "Sunwell Plateau PTR Testing - December 18-21",
+   "url": "https://us.forums.blizzard.com/en/wow/t/sunwell-plateau-ptr-testing-december-18-21/2450836",
+   "publishedUtc": "2026-12-15T00:05:09.168Z",
+   "publishedBj": "2026-12-15 08:05",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2450833,
+   "title": "The Burning Crusade Classic Anniversary - Fury of the Sunwell PTR",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-burning-crusade-classic-anniversary-fury-of-the-sunwell-ptr/2450833",
+   "publishedUtc": "2026-12-15T00:02:00.081Z",
+   "publishedBj": "2026-12-15 08:02",
+   "by": "Kaivax",
+   "level": ""
+  },
   {
    "id": 2447984,
    "title": "WoW Forever Class Tuning Incoming - December 15",
@@ -335,33 +362,6 @@
    "publishedBj": "2026-11-07 05:11",
    "by": "Kaivax",
    "level": "C"
-  },
-  {
-   "id": 2403040,
-   "title": "WoW: Forever Hotfixes - December 11, 2026",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040",
-   "publishedUtc": "2026-11-06T02:34:10.142Z",
-   "publishedBj": "2026-11-06 10:34",
-   "by": "Kaivax",
-   "level": "C"
-  },
-  {
-   "id": 2402937,
-   "title": "The Venomous Abyss Raid Tuning Incoming",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-venomous-abyss-raid-tuning-incoming/2402937",
-   "publishedUtc": "2026-11-06T00:24:25.895Z",
-   "publishedBj": "2026-11-06 08:24",
-   "by": "Linxy",
-   "level": "B"
-  },
-  {
-   "id": 2402367,
-   "title": "Phasing issues with group still persist from beta",
-   "url": "https://us.forums.blizzard.com/en/wow/t/phasing-issues-with-group-still-persist-from-beta/2402367",
-   "publishedUtc": "2026-11-05T15:44:57.993Z",
-   "publishedBj": "2026-11-05 23:44",
-   "by": "Kaivax",
-   "level": ""
   }
  ]
 }
