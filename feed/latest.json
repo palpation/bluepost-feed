@@ -1,7 +1,7 @@
 {
- "generatedAtUtc": "2026-12-16T23:19:18.442Z",
- "generatedAtBj": "2026-12-17 07:19",
- "newThisRun": 0,
+ "generatedAtUtc": "2026-12-16T23:49:21.706Z",
+ "generatedAtBj": "2026-12-17 07:49",
+ "newThisRun": 2,
  "items": [
   {
    "id": 2453136,
@@ -11,6 +11,15 @@
    "publishedBj": "2026-12-17 05:18",
    "by": "Kaivax",
    "level": "C"
+  },
+  {
+   "id": 2452857,
+   "title": "Raided Onyxia on 12/10, still locked to raid",
+   "url": "https://us.forums.blizzard.com/en/wow/t/raided-onyxia-on-1210-still-locked-to-raid/2452857",
+   "publishedUtc": "2026-12-16T17:29:27.538Z",
+   "publishedBj": "2026-12-17 01:29",
+   "by": "Kaivax",
+   "level": "B"
   },
   {
    "id": 2452302,
@@ -29,6 +38,15 @@
    "publishedBj": "2026-12-16 08:04",
    "by": "Kaivax",
    "level": "C"
+  },
+  {
+   "id": 2452040,
+   "title": "Weekly Raid lockout hasn't reset yet",
+   "url": "https://us.forums.blizzard.com/en/wow/t/weekly-raid-lockout-hasnt-reset-yet/2452040",
+   "publishedUtc": "2026-12-15T23:13:51.515Z",
+   "publishedBj": "2026-12-16 07:13",
+   "by": "Kaivax",
+   "level": "B"
   },
   {
    "id": 2451978,
@@ -344,24 +362,6 @@
    "publishedBj": "2026-11-11 01:09",
    "by": "Kaivax",
    "level": ""
-  },
-  {
-   "id": 2408781,
-   "title": "PvP Faction Balance Updates - November 10",
-   "url": "https://us.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-november-10/2408781",
-   "publishedUtc": "2026-11-10T02:05:13.401Z",
-   "publishedBj": "2026-11-10 10:05",
-   "by": "Kaivax",
-   "level": "C"
-  },
-  {
-   "id": 2406595,
-   "title": "Dungeon Enemy XP Increased - November 8",
-   "url": "https://us.forums.blizzard.com/en/wow/t/dungeon-enemy-xp-increased-november-8/2406595",
-   "publishedUtc": "2026-11-08T19:47:33.345Z",
-   "publishedBj": "2026-11-09 03:47",
-   "by": "Kaivax",
-   "level": "B"
   }
  ]
 }
