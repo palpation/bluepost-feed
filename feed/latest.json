@@ -1,6 +1,6 @@
 {
- "generatedAtUtc": "2026-12-17T21:52:33.198Z",
- "generatedAtBj": "2026-12-18 05:52",
+ "generatedAtUtc": "2026-12-17T22:22:35.973Z",
+ "generatedAtBj": "2026-12-18 06:22",
  "newThisRun": 0,
  "items": [
   {
@@ -83,15 +83,6 @@
    "publishedBj": "2026-12-16 07:13",
    "by": "Kaivax",
    "level": "B"
-  },
-  {
-   "id": 2451978,
-   "title": "Radiant Screams Play with the Blues – December 16",
-   "url": "https://us.forums.blizzard.com/en/wow/t/radiant-screams-play-with-the-blues-%E2%80%93-december-16/2451978",
-   "publishedUtc": "2026-12-15T22:29:52.446Z",
-   "publishedBj": "2026-12-16 06:29",
-   "by": "Linxy",
-   "level": ""
   },
   {
    "id": 2450860,
@@ -184,15 +175,6 @@
    "level": ""
   },
   {
-   "id": 2443549,
-   "title": "Feedback: Midnight Season 3 Dungeon Testing December 8th",
-   "url": "https://us.forums.blizzard.com/en/wow/t/feedback-midnight-season-3-dungeon-testing-december-8th/2443549",
-   "publishedUtc": "2026-12-08T17:24:13.895Z",
-   "publishedBj": "2026-12-09 01:24",
-   "by": "Linxy",
-   "level": "B"
-  },
-  {
    "id": 2443444,
    "title": "Character Gone",
    "url": "https://us.forums.blizzard.com/en/wow/t/character-gone/2443444",
@@ -200,15 +182,6 @@
    "publishedBj": "2026-12-09 00:30",
    "by": "Kaivax",
    "level": ""
-  },
-  {
-   "id": 2442908,
-   "title": "Keybindings, Macros, CVars, and Edit Mode Settings Restoration Incoming – December 9",
-   "url": "https://us.forums.blizzard.com/en/wow/t/keybindings-macros-cvars-and-edit-mode-settings-restoration-incoming-%E2%80%93-december-9/2442908",
-   "publishedUtc": "2026-12-08T03:12:49.237Z",
-   "publishedBj": "2026-12-08 11:12",
-   "by": "Linxy",
-   "level": "C"
   },
   {
    "id": 2439601,
@@ -229,15 +202,6 @@
    "level": "C"
   },
   {
-   "id": 2437761,
-   "title": "Introducing the PvP Journey in Midnight Season 3",
-   "url": "https://us.forums.blizzard.com/en/wow/t/introducing-the-pvp-journey-in-midnight-season-3/2437761",
-   "publishedUtc": "2026-12-03T18:02:59.549Z",
-   "publishedBj": "2026-12-04 02:02",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
    "id": 2437758,
    "title": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
    "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758",
@@ -245,69 +209,6 @@
    "publishedBj": "2026-12-04 02:02",
    "by": "Kaivax",
    "level": "B"
-  },
-  {
-   "id": 2437755,
-   "title": "Feedback: Midnight Season 3 Tier Set Design",
-   "url": "https://us.forums.blizzard.com/en/wow/t/feedback-midnight-season-3-tier-set-design/2437755",
-   "publishedUtc": "2026-12-03T18:00:42.559Z",
-   "publishedBj": "2026-12-04 02:00",
-   "by": "Linxy",
-   "level": "B"
-  },
-  {
-   "id": 2437748,
-   "title": "Midnight: Eclipse PTR Development Notes",
-   "url": "https://us.forums.blizzard.com/en/wow/t/midnight-eclipse-ptr-development-notes/2437748",
-   "publishedUtc": "2026-12-03T17:52:10.384Z",
-   "publishedBj": "2026-12-04 01:52",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2437078,
-   "title": "World of Warcraft: Midnight Hotfixes - December 15",
-   "url": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-15/2437078",
-   "publishedUtc": "2026-12-03T02:38:43.584Z",
-   "publishedBj": "2026-12-03 10:38",
-   "by": "Linxy",
-   "level": "A"
-  },
-  {
-   "id": 2435830,
-   "title": "Game just deleted ALL my UI presets",
-   "url": "https://us.forums.blizzard.com/en/wow/t/game-just-deleted-all-my-ui-presets/2435830",
-   "publishedUtc": "2026-12-02T05:28:27.032Z",
-   "publishedBj": "2026-12-02 13:28",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2435584,
-   "title": "Unable to apply Runeforge",
-   "url": "https://us.forums.blizzard.com/en/wow/t/unable-to-apply-runeforge/2435584",
-   "publishedUtc": "2026-12-02T02:05:26.765Z",
-   "publishedBj": "2026-12-02 10:05",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2435427,
-   "title": "Disconnecting everytime I try to turn in a quest or leave Silvermoon",
-   "url": "https://us.forums.blizzard.com/en/wow/t/disconnecting-everytime-i-try-to-turn-in-a-quest-or-leave-silvermoon/2435427",
-   "publishedUtc": "2026-12-02T01:00:31.605Z",
-   "publishedBj": "2026-12-02 09:00",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2435304,
-   "title": "Midnight: 12.1.7 Known Issues and Information - Updated December 15",
-   "url": "https://us.forums.blizzard.com/en/wow/t/midnight-1217-known-issues-and-information-updated-december-15/2435304",
-   "publishedUtc": "2026-12-02T00:25:05.665Z",
-   "publishedBj": "2026-12-02 08:25",
-   "by": "Linxy",
-   "level": "C"
   },
   {
    "id": 2429074,
@@ -360,6 +261,105 @@
    "url": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757",
    "publishedUtc": "2026-11-17T18:38:11.809Z",
    "publishedBj": "2026-11-18 02:38",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2416343,
+   "title": "Player-Level Dungeon XP Adjustment - November 14",
+   "url": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343",
+   "publishedUtc": "2026-11-15T01:18:23.062Z",
+   "publishedBj": "2026-11-15 09:18",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2415068,
+   "title": "Lost Training Purchase Refunds - November 13",
+   "url": "https://us.forums.blizzard.com/en/wow/t/lost-training-purchase-refunds-november-13/2415068",
+   "publishedUtc": "2026-11-14T01:36:48.702Z",
+   "publishedBj": "2026-11-14 09:36",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2412856,
+   "title": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-7-turbo-nerds-lore-ing-out-ft-nobbel87-platinum-wow/2412856",
+   "publishedUtc": "2026-11-12T17:46:04.660Z",
+   "publishedBj": "2026-11-13 01:46",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2409772,
+   "title": "Bugged/missing shaman totems since Monday's server chaos",
+   "url": "https://us.forums.blizzard.com/en/wow/t/buggedmissing-shaman-totems-since-mondays-server-chaos/2409772",
+   "publishedUtc": "2026-11-10T17:09:56.320Z",
+   "publishedBj": "2026-11-11 01:09",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2408781,
+   "title": "PvP Faction Balance Updates - November 10",
+   "url": "https://us.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-november-10/2408781",
+   "publishedUtc": "2026-11-10T02:05:13.401Z",
+   "publishedBj": "2026-11-10 10:05",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2406595,
+   "title": "Dungeon Enemy XP Increased - November 8",
+   "url": "https://us.forums.blizzard.com/en/wow/t/dungeon-enemy-xp-increased-november-8/2406595",
+   "publishedUtc": "2026-11-08T19:47:33.345Z",
+   "publishedBj": "2026-11-09 03:47",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2406555,
+   "title": "The majority WANTS increased dungeon XP",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-majority-wants-increased-dungeon-xp/2406555",
+   "publishedUtc": "2026-11-08T19:18:25.411Z",
+   "publishedBj": "2026-11-09 03:18",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2405161,
+   "title": "Gold at 60 for quests",
+   "url": "https://us.forums.blizzard.com/en/wow/t/gold-at-60-for-quests/2405161",
+   "publishedUtc": "2026-11-07T16:47:47.638Z",
+   "publishedBj": "2026-11-08 00:47",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2404092,
+   "title": "Class Tuning Incoming - November 10",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-november-10/2404092",
+   "publishedUtc": "2026-11-06T21:11:38.993Z",
+   "publishedBj": "2026-11-07 05:11",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2403040,
+   "title": "WoW: Forever Hotfixes - December 16, 2026",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040",
+   "publishedUtc": "2026-11-06T02:34:10.142Z",
+   "publishedBj": "2026-11-06 10:34",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2402367,
+   "title": "Phasing issues with group still persist from beta",
+   "url": "https://us.forums.blizzard.com/en/wow/t/phasing-issues-with-group-still-persist-from-beta/2402367",
+   "publishedUtc": "2026-11-05T15:44:57.993Z",
+   "publishedBj": "2026-11-05 23:44",
    "by": "Kaivax",
    "level": ""
   }
