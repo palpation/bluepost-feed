@@ -1,8 +1,17 @@
 {
- "generatedAtUtc": "2026-12-18T18:25:19.704Z",
- "generatedAtBj": "2026-12-19 02:25",
- "newThisRun": 0,
+ "generatedAtUtc": "2026-12-18T18:55:22.509Z",
+ "generatedAtBj": "2026-12-19 02:55",
+ "newThisRun": 1,
  "items": [
+  {
+   "id": 2454732,
+   "title": "Please change campfire buffs to not get wiped out by blessing of kings",
+   "url": "https://us.forums.blizzard.com/en/wow/t/please-change-campfire-buffs-to-not-get-wiped-out-by-blessing-of-kings/2454732",
+   "publishedUtc": "2026-12-18T04:22:49.963Z",
+   "publishedBj": "2026-12-18 12:22",
+   "by": "Kaivax",
+   "level": ""
+  },
   {
    "id": 2453136,
    "title": "PTR Patch 1.60.2 Development Notes",
@@ -351,15 +360,6 @@
    "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-8-catching-up-on-classes/2422535",
    "publishedUtc": "2026-11-19T17:35:01.878Z",
    "publishedBj": "2026-11-20 01:35",
-   "by": "Kaivax",
-   "level": ""
-  },
-  {
-   "id": 2419757,
-   "title": "Actions For Blackmaw Hold Abuse - November 17",
-   "url": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757",
-   "publishedUtc": "2026-11-17T18:38:11.809Z",
-   "publishedBj": "2026-11-18 02:38",
    "by": "Kaivax",
    "level": ""
   }
