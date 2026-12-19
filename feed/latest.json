@@ -1,8 +1,17 @@
 {
- "generatedAtUtc": "2026-12-19T00:56:31.762Z",
- "generatedAtBj": "2026-12-19 08:56",
- "newThisRun": 0,
+ "generatedAtUtc": "2026-12-19T01:26:33.500Z",
+ "generatedAtBj": "2026-12-19 09:26",
+ "newThisRun": 1,
  "items": [
+  {
+   "id": 2455660,
+   "title": "A Letter From the WoW Forever Team",
+   "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660",
+   "publishedUtc": "2026-12-19T01:26:24.899Z",
+   "publishedBj": "2026-12-19 09:26",
+   "by": "Kaivax",
+   "level": ""
+  },
   {
    "id": 2454732,
    "title": "Please change campfire buffs to not get wiped out by blessing of kings",
@@ -351,15 +360,6 @@
    "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-november-10/2404092",
    "publishedUtc": "2026-11-06T21:11:38.993Z",
    "publishedBj": "2026-11-07 05:11",
-   "by": "Kaivax",
-   "level": "C"
-  },
-  {
-   "id": 2403040,
-   "title": "WoW: Forever Hotfixes - December 17, 2026",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040",
-   "publishedUtc": "2026-11-06T02:34:10.142Z",
-   "publishedBj": "2026-11-06 10:34",
    "by": "Kaivax",
    "level": "C"
   }
