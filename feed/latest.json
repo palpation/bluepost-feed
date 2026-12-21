@@ -1,8 +1,17 @@
 {
- "generatedAtUtc": "2026-12-21T18:40:49.534Z",
- "generatedAtBj": "2026-12-22 02:40",
- "newThisRun": 0,
+ "generatedAtUtc": "2026-12-21T19:10:51.860Z",
+ "generatedAtBj": "2026-12-22 03:10",
+ "newThisRun": 1,
  "items": [
+  {
+   "id": 2457893,
+   "title": "Mage Tuning Incoming - December 22",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893",
+   "publishedUtc": "2026-12-21T18:54:02.460Z",
+   "publishedBj": "2026-12-22 02:54",
+   "by": "Kaivax",
+   "level": "C"
+  },
   {
    "id": 2455660,
    "title": "A Letter From the WoW Forever Team",
@@ -353,15 +362,6 @@
    "publishedBj": "2026-11-08 00:47",
    "by": "Kaivax",
    "level": ""
-  },
-  {
-   "id": 2404092,
-   "title": "Class Tuning Incoming - November 10",
-   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-november-10/2404092",
-   "publishedUtc": "2026-11-06T21:11:38.993Z",
-   "publishedBj": "2026-11-07 05:11",
-   "by": "Kaivax",
-   "level": "C"
   }
  ]
 }
