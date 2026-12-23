@@ -1,6 +1,6 @@
 {
- "generatedAtUtc": "2026-12-23T23:19:04.030Z",
- "generatedAtBj": "2026-12-24 07:19",
+ "generatedAtUtc": "2026-12-23T23:49:06.543Z",
+ "generatedAtBj": "2026-12-24 07:49",
  "newThisRun": 0,
  "items": [
   {
@@ -38,51 +38,6 @@
    "publishedBj": "2026-12-17 05:18",
    "by": "Kaivax",
    "level": "C"
-  },
-  {
-   "id": 2452892,
-   "title": "Locked out from all raids from last week",
-   "url": "https://us.forums.blizzard.com/en/wow/t/locked-out-from-all-raids-from-last-week/2452892",
-   "publishedUtc": "2026-12-16T18:08:24.628Z",
-   "publishedBj": "2026-12-17 02:08",
-   "by": "Kaivax",
-   "level": "B"
-  },
-  {
-   "id": 2452872,
-   "title": "Onyxia Raid Lockout Still Active After Weekly Reset",
-   "url": "https://us.forums.blizzard.com/en/wow/t/onyxia-raid-lockout-still-active-after-weekly-reset/2452872",
-   "publishedUtc": "2026-12-16T17:43:35.577Z",
-   "publishedBj": "2026-12-17 01:43",
-   "by": "Kaivax",
-   "level": "B"
-  },
-  {
-   "id": 2452857,
-   "title": "Raided Onyxia on 12/10, still locked to raid",
-   "url": "https://us.forums.blizzard.com/en/wow/t/raided-onyxia-on-1210-still-locked-to-raid/2452857",
-   "publishedUtc": "2026-12-16T17:29:27.538Z",
-   "publishedBj": "2026-12-17 01:29",
-   "by": "Kaivax",
-   "level": "B"
-  },
-  {
-   "id": 2452701,
-   "title": "Raid Lockouts Not Resetting",
-   "url": "https://us.forums.blizzard.com/en/wow/t/raid-lockouts-not-resetting/2452701",
-   "publishedUtc": "2026-12-16T14:53:44.854Z",
-   "publishedBj": "2026-12-16 22:53",
-   "by": "Kaivax",
-   "level": "B"
-  },
-  {
-   "id": 2452377,
-   "title": "WoW Forever: Onyxia Raid Lockout Didn't Reset with Maintenance",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-onyxia-raid-lockout-didnt-reset-with-maintenance/2452377",
-   "publishedUtc": "2026-12-16T03:45:49.292Z",
-   "publishedBj": "2026-12-16 11:45",
-   "by": "Kaivax",
-   "level": "B"
   },
   {
    "id": 2452302,
@@ -360,6 +315,51 @@
    "url": "https://us.forums.blizzard.com/en/wow/t/gold-at-60-for-quests/2405161",
    "publishedUtc": "2026-11-07T16:47:47.638Z",
    "publishedBj": "2026-11-08 00:47",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2404092,
+   "title": "Class Tuning Incoming - November 10",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-november-10/2404092",
+   "publishedUtc": "2026-11-06T21:11:38.993Z",
+   "publishedBj": "2026-11-07 05:11",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2403040,
+   "title": "WoW: Forever Hotfixes - December 18, 2026",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040",
+   "publishedUtc": "2026-11-06T02:34:10.142Z",
+   "publishedBj": "2026-11-06 10:34",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2402367,
+   "title": "Phasing issues with group still persist from beta",
+   "url": "https://us.forums.blizzard.com/en/wow/t/phasing-issues-with-group-still-persist-from-beta/2402367",
+   "publishedUtc": "2026-11-05T15:44:57.993Z",
+   "publishedBj": "2026-11-05 23:44",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2402363,
+   "title": "Known Issues - WoW Forever - Updated Nov. 5",
+   "url": "https://us.forums.blizzard.com/en/wow/t/known-issues-wow-forever-updated-nov-5/2402363",
+   "publishedUtc": "2026-11-05T15:42:52.240Z",
+   "publishedBj": "2026-11-05 23:42",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2402319,
+   "title": "WoW Forever Bug Report Forum Guidelines",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-bug-report-forum-guidelines/2402319",
+   "publishedUtc": "2026-11-05T15:22:45.843Z",
+   "publishedBj": "2026-11-05 23:22",
    "by": "Kaivax",
    "level": ""
   }
