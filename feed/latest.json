@@ -1,78 +1,366 @@
 {
- "generatedAtUtc": "2026-12-30T10:41:45.963Z",
- "generatedAtBj": "2026-12-30 18:41",
+ "generatedAtUtc": "2026-12-30T11:11:48.418Z",
+ "generatedAtBj": "2026-12-30 19:11",
  "newThisRun": 0,
  "items": [
   {
-   "id": 526621,
-   "title": "Hello! New Blue Here!",
-   "url": "https://us.forums.blizzard.com/en/wow/t/hello-new-blue-here/526621",
-   "publishedUtc": "2020-05-14T23:43:37.017Z",
-   "publishedBj": "2020-05-15 07:43",
-   "by": "Lore",
-   "level": ""
-  },
-  {
-   "id": 301488,
-   "title": "\"it's not cheating or an exploit, it's a clever use of game mechanics which Blizz tolerates and actually encourages\"",
-   "url": "https://us.forums.blizzard.com/en/wow/t/its-not-cheating-or-an-exploit-its-a-clever-use-of-game-mechanics-which-blizz-tolerates-and-actually-encourages/301488",
-   "publishedUtc": "2019-09-16T16:11:27.574Z",
-   "publishedBj": "2019-09-17 00:11",
-   "by": "Lore",
-   "level": ""
-  },
-  {
-   "id": 54500,
-   "title": "Artifact Power Adjustments from Islands Bug",
-   "url": "https://us.forums.blizzard.com/en/wow/t/artifact-power-adjustments-from-islands-bug/54500",
-   "publishedUtc": "2018-12-20T21:53:09.083Z",
-   "publishedBj": "2018-12-21 05:53",
-   "by": "Lore",
+   "id": 2457893,
+   "title": "Mage Tuning Incoming - December 22",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893",
+   "publishedUtc": "2026-12-21T18:54:02.460Z",
+   "publishedBj": "2026-12-22 02:54",
+   "by": "Kaivax",
    "level": "C"
   },
   {
-   "id": 51201,
-   "title": "The Smoochums issue",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-smoochums-issue/51201",
-   "publishedUtc": "2018-12-17T13:26:28.221Z",
-   "publishedBj": "2018-12-17 21:26",
-   "by": "Lore",
+   "id": 2455660,
+   "title": "A Letter From the WoW Forever Team",
+   "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660",
+   "publishedUtc": "2026-12-19T01:26:24.899Z",
+   "publishedBj": "2026-12-19 09:26",
+   "by": "Kaivax",
    "level": ""
   },
   {
-   "id": 48801,
-   "title": "Ivus loot bug reverted yet?",
-   "url": "https://us.forums.blizzard.com/en/wow/t/ivus-loot-bug-reverted-yet/48801",
-   "publishedUtc": "2018-12-15T02:41:01.779Z",
-   "publishedBj": "2018-12-15 10:41",
-   "by": "Lore",
+   "id": 2454732,
+   "title": "Please change campfire buffs to not get wiped out by blessing of kings",
+   "url": "https://us.forums.blizzard.com/en/wow/t/please-change-campfire-buffs-to-not-get-wiped-out-by-blessing-of-kings/2454732",
+   "publishedUtc": "2026-12-18T04:22:49.963Z",
+   "publishedBj": "2026-12-18 12:22",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2453136,
+   "title": "PTR Patch 1.60.2 Development Notes",
+   "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136",
+   "publishedUtc": "2026-12-16T21:18:34.871Z",
+   "publishedBj": "2026-12-17 05:18",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2452302,
+   "title": "WoW: Forever Additional Raid Adjustments - December 16",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302",
+   "publishedUtc": "2026-12-16T02:13:28.452Z",
+   "publishedBj": "2026-12-16 10:13",
+   "by": "Kaivax",
    "level": "B"
   },
   {
-   "id": 9086,
-   "title": "Type /LFR in the demo",
-   "url": "https://us.forums.blizzard.com/en/wow/t/type-lfr-in-the-demo/9086",
-   "publishedUtc": "2018-11-02T22:18:13.000Z",
-   "publishedBj": "2018-11-03 06:18",
-   "by": "Lore",
+   "id": 2452142,
+   "title": "The WoW Forever Patch 1.60.2 Public Test Realm",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/2452142",
+   "publishedUtc": "2026-12-16T00:04:43.279Z",
+   "publishedBj": "2026-12-16 08:04",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2452040,
+   "title": "Weekly Raid lockout hasn't reset yet",
+   "url": "https://us.forums.blizzard.com/en/wow/t/weekly-raid-lockout-hasnt-reset-yet/2452040",
+   "publishedUtc": "2026-12-15T23:13:51.515Z",
+   "publishedBj": "2026-12-16 07:13",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2450860,
+   "title": "Is PvP Gear going to be updated as well?",
+   "url": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860",
+   "publishedUtc": "2026-12-15T00:43:23.091Z",
+   "publishedBj": "2026-12-15 08:43",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2450837,
+   "title": "Fury of the Sunwell PTR Testing is now Underway",
+   "url": "https://us.forums.blizzard.com/en/wow/t/fury-of-the-sunwell-ptr-testing-is-now-underway/2450837",
+   "publishedUtc": "2026-12-15T00:07:21.058Z",
+   "publishedBj": "2026-12-15 08:07",
+   "by": "Kaivax",
    "level": ""
   },
   {
-   "id": 8778,
-   "title": "Guys calm down! (No Sharding thread)",
-   "url": "https://us.forums.blizzard.com/en/wow/t/guys-calm-down-no-sharding-thread/8778",
-   "publishedUtc": "2018-11-02T22:07:05.000Z",
-   "publishedBj": "2018-11-03 06:07",
-   "by": "Lore",
+   "id": 2450836,
+   "title": "Sunwell Plateau PTR Testing - December 18-21",
+   "url": "https://us.forums.blizzard.com/en/wow/t/sunwell-plateau-ptr-testing-december-18-21/2450836",
+   "publishedUtc": "2026-12-15T00:05:09.168Z",
+   "publishedBj": "2026-12-15 08:05",
+   "by": "Kaivax",
    "level": ""
   },
   {
-   "id": 14901,
-   "title": "Playing the Classic Demo",
-   "url": "https://us.forums.blizzard.com/en/wow/t/playing-the-classic-demo/14901",
-   "publishedUtc": "2018-11-01T15:25:15.000Z",
-   "publishedBj": "2018-11-01 23:25",
-   "by": "Lore",
+   "id": 2450833,
+   "title": "The Burning Crusade Classic Anniversary - Fury of the Sunwell PTR",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-burning-crusade-classic-anniversary-fury-of-the-sunwell-ptr/2450833",
+   "publishedUtc": "2026-12-15T00:02:00.081Z",
+   "publishedBj": "2026-12-15 08:02",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2447984,
+   "title": "WoW Forever Class Tuning Incoming - December 15",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+   "publishedUtc": "2026-12-12T05:55:21.708Z",
+   "publishedBj": "2026-12-12 13:55",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2447823,
+   "title": "WoW Forever Raid Items Update Incoming",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823",
+   "publishedUtc": "2026-12-12T01:35:53.901Z",
+   "publishedBj": "2026-12-12 09:35",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2447585,
+   "title": "Adjustments to Consumables are Now Live - December 11",
+   "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585",
+   "publishedUtc": "2026-12-11T22:06:43.198Z",
+   "publishedBj": "2026-12-12 06:06",
+   "by": "Kaivax",
+   "level": "A"
+  },
+  {
+   "id": 2446356,
+   "title": "WoW Forever Raid Adjustments – December 10",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356",
+   "publishedUtc": "2026-12-10T23:20:03.965Z",
+   "publishedBj": "2026-12-11 07:20",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2446059,
+   "title": "The WoW Forever Podcast: Episode 10 - Game Design and Development Philosophy",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059",
+   "publishedUtc": "2026-12-10T19:08:37.622Z",
+   "publishedBj": "2026-12-11 03:08",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2443604,
+   "title": "Darkmoon decks still cant be used?",
+   "url": "https://us.forums.blizzard.com/en/wow/t/darkmoon-decks-still-cant-be-used/2443604",
+   "publishedUtc": "2026-12-08T18:13:12.334Z",
+   "publishedBj": "2026-12-09 02:13",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2443444,
+   "title": "Character Gone",
+   "url": "https://us.forums.blizzard.com/en/wow/t/character-gone/2443444",
+   "publishedUtc": "2026-12-08T16:30:07.390Z",
+   "publishedBj": "2026-12-09 00:30",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2439601,
+   "title": "Subscription Purchase Issue - December 4",
+   "url": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601",
+   "publishedUtc": "2026-12-05T02:01:39.324Z",
+   "publishedBj": "2026-12-05 10:01",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2438971,
+   "title": "Class Tuning Incoming – December 4, 7",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971",
+   "publishedUtc": "2026-12-04T19:36:20.793Z",
+   "publishedBj": "2026-12-05 03:36",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2437758,
+   "title": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758",
+   "publishedUtc": "2026-12-03T18:02:05.583Z",
+   "publishedBj": "2026-12-04 02:02",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2429074,
+   "title": "Alterac Valley Adjustments - November 25",
+   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074",
+   "publishedUtc": "2026-11-25T19:42:28.569Z",
+   "publishedBj": "2026-11-26 03:42",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2429007,
+   "title": "Balance Druid Adjustments - November 25",
+   "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007",
+   "publishedUtc": "2026-11-25T18:32:04.179Z",
+   "publishedBj": "2026-11-26 02:32",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2426335,
+   "title": "Lockbox exploit and economy hold heuristic",
+   "url": "https://us.forums.blizzard.com/en/wow/t/lockbox-exploit-and-economy-hold-heuristic/2426335",
+   "publishedUtc": "2026-11-23T01:58:06.573Z",
+   "publishedBj": "2026-11-23 09:58",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2424420,
+   "title": "Epic Mount Riding Skill",
+   "url": "https://us.forums.blizzard.com/en/wow/t/epic-mount-riding-skill/2424420",
+   "publishedUtc": "2026-11-21T07:09:08.838Z",
+   "publishedBj": "2026-11-21 15:09",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2422535,
+   "title": "The WoW Forever Podcast: Episode 8 - Catching Up On Classes",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-8-catching-up-on-classes/2422535",
+   "publishedUtc": "2026-11-19T17:35:01.878Z",
+   "publishedBj": "2026-11-20 01:35",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2419757,
+   "title": "Actions For Blackmaw Hold Abuse - November 17",
+   "url": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757",
+   "publishedUtc": "2026-11-17T18:38:11.809Z",
+   "publishedBj": "2026-11-18 02:38",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2416343,
+   "title": "Player-Level Dungeon XP Adjustment - November 14",
+   "url": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343",
+   "publishedUtc": "2026-11-15T01:18:23.062Z",
+   "publishedBj": "2026-11-15 09:18",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2415068,
+   "title": "Lost Training Purchase Refunds - November 13",
+   "url": "https://us.forums.blizzard.com/en/wow/t/lost-training-purchase-refunds-november-13/2415068",
+   "publishedUtc": "2026-11-14T01:36:48.702Z",
+   "publishedBj": "2026-11-14 09:36",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2412856,
+   "title": "The WoW Forever Podcast: Episode 7 - Turbo Nerds Lore-ing Out ft. @Nobbel87 & Platinum WoW",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-7-turbo-nerds-lore-ing-out-ft-nobbel87-platinum-wow/2412856",
+   "publishedUtc": "2026-11-12T17:46:04.660Z",
+   "publishedBj": "2026-11-13 01:46",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2409772,
+   "title": "Bugged/missing shaman totems since Monday's server chaos",
+   "url": "https://us.forums.blizzard.com/en/wow/t/buggedmissing-shaman-totems-since-mondays-server-chaos/2409772",
+   "publishedUtc": "2026-11-10T17:09:56.320Z",
+   "publishedBj": "2026-11-11 01:09",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2408781,
+   "title": "PvP Faction Balance Updates - November 10",
+   "url": "https://us.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-november-10/2408781",
+   "publishedUtc": "2026-11-10T02:05:13.401Z",
+   "publishedBj": "2026-11-10 10:05",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2406595,
+   "title": "Dungeon Enemy XP Increased - November 8",
+   "url": "https://us.forums.blizzard.com/en/wow/t/dungeon-enemy-xp-increased-november-8/2406595",
+   "publishedUtc": "2026-11-08T19:47:33.345Z",
+   "publishedBj": "2026-11-09 03:47",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2406555,
+   "title": "The majority WANTS increased dungeon XP",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-majority-wants-increased-dungeon-xp/2406555",
+   "publishedUtc": "2026-11-08T19:18:25.411Z",
+   "publishedBj": "2026-11-09 03:18",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2405161,
+   "title": "Gold at 60 for quests",
+   "url": "https://us.forums.blizzard.com/en/wow/t/gold-at-60-for-quests/2405161",
+   "publishedUtc": "2026-11-07T16:47:47.638Z",
+   "publishedBj": "2026-11-08 00:47",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2404092,
+   "title": "Class Tuning Incoming - November 10",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-november-10/2404092",
+   "publishedUtc": "2026-11-06T21:11:38.993Z",
+   "publishedBj": "2026-11-07 05:11",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2403040,
+   "title": "WoW: Forever Hotfixes - December 18, 2026",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040",
+   "publishedUtc": "2026-11-06T02:34:10.142Z",
+   "publishedBj": "2026-11-06 10:34",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2402367,
+   "title": "Phasing issues with group still persist from beta",
+   "url": "https://us.forums.blizzard.com/en/wow/t/phasing-issues-with-group-still-persist-from-beta/2402367",
+   "publishedUtc": "2026-11-05T15:44:57.993Z",
+   "publishedBj": "2026-11-05 23:44",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2402363,
+   "title": "Known Issues - WoW Forever - Updated Nov. 5",
+   "url": "https://us.forums.blizzard.com/en/wow/t/known-issues-wow-forever-updated-nov-5/2402363",
+   "publishedUtc": "2026-11-05T15:42:52.240Z",
+   "publishedBj": "2026-11-05 23:42",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2402319,
+   "title": "WoW Forever Bug Report Forum Guidelines",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-bug-report-forum-guidelines/2402319",
+   "publishedUtc": "2026-11-05T15:22:45.843Z",
+   "publishedBj": "2026-11-05 23:22",
+   "by": "Kaivax",
    "level": ""
   }
  ]
