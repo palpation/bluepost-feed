@@ -1,6 +1,6 @@
 {
- "generatedAtUtc": "2026-12-31T14:16:06.077Z",
- "generatedAtBj": "2026-12-31 22:16",
+ "generatedAtUtc": "2026-12-31T14:46:08.613Z",
+ "generatedAtBj": "2026-12-31 22:46",
  "newThisRun": 0,
  "items": [
   {
@@ -22,12 +22,165 @@
    "level": ""
   },
   {
+   "id": 2457893,
+   "title": "Mage Tuning Incoming - December 22",
+   "url": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893",
+   "publishedUtc": "2026-12-21T18:54:02.460Z",
+   "publishedBj": "2026-12-22 02:54",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2455660,
+   "title": "A Letter From the WoW Forever Team",
+   "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660",
+   "publishedUtc": "2026-12-19T01:26:24.899Z",
+   "publishedBj": "2026-12-19 09:26",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2454732,
+   "title": "Please change campfire buffs to not get wiped out by blessing of kings",
+   "url": "https://us.forums.blizzard.com/en/wow/t/please-change-campfire-buffs-to-not-get-wiped-out-by-blessing-of-kings/2454732",
+   "publishedUtc": "2026-12-18T04:22:49.963Z",
+   "publishedBj": "2026-12-18 12:22",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2453136,
+   "title": "PTR Patch 1.60.2 Development Notes",
+   "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136",
+   "publishedUtc": "2026-12-16T21:18:34.871Z",
+   "publishedBj": "2026-12-17 05:18",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2452302,
+   "title": "WoW: Forever Additional Raid Adjustments - December 16",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302",
+   "publishedUtc": "2026-12-16T02:13:28.452Z",
+   "publishedBj": "2026-12-16 10:13",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2452142,
+   "title": "The WoW Forever Patch 1.60.2 Public Test Realm",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/2452142",
+   "publishedUtc": "2026-12-16T00:04:43.279Z",
+   "publishedBj": "2026-12-16 08:04",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2452040,
+   "title": "Weekly Raid lockout hasn't reset yet",
+   "url": "https://us.forums.blizzard.com/en/wow/t/weekly-raid-lockout-hasnt-reset-yet/2452040",
+   "publishedUtc": "2026-12-15T23:13:51.515Z",
+   "publishedBj": "2026-12-16 07:13",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
    "id": 2451978,
    "title": "Radiant Screams Play with the Blues – December 16",
    "url": "https://us.forums.blizzard.com/en/wow/t/radiant-screams-play-with-the-blues-%E2%80%93-december-16/2451978",
    "publishedUtc": "2026-12-15T22:29:52.446Z",
    "publishedBj": "2026-12-16 06:29",
    "by": "Linxy",
+   "level": ""
+  },
+  {
+   "id": 2450860,
+   "title": "Is PvP Gear going to be updated as well?",
+   "url": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860",
+   "publishedUtc": "2026-12-15T00:43:23.091Z",
+   "publishedBj": "2026-12-15 08:43",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2450837,
+   "title": "Fury of the Sunwell PTR Testing is now Underway",
+   "url": "https://us.forums.blizzard.com/en/wow/t/fury-of-the-sunwell-ptr-testing-is-now-underway/2450837",
+   "publishedUtc": "2026-12-15T00:07:21.058Z",
+   "publishedBj": "2026-12-15 08:07",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2450836,
+   "title": "Sunwell Plateau PTR Testing - December 18-21",
+   "url": "https://us.forums.blizzard.com/en/wow/t/sunwell-plateau-ptr-testing-december-18-21/2450836",
+   "publishedUtc": "2026-12-15T00:05:09.168Z",
+   "publishedBj": "2026-12-15 08:05",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2450833,
+   "title": "The Burning Crusade Classic Anniversary - Fury of the Sunwell PTR",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-burning-crusade-classic-anniversary-fury-of-the-sunwell-ptr/2450833",
+   "publishedUtc": "2026-12-15T00:02:00.081Z",
+   "publishedBj": "2026-12-15 08:02",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2447984,
+   "title": "WoW Forever Class Tuning Incoming - December 15",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+   "publishedUtc": "2026-12-12T05:55:21.708Z",
+   "publishedBj": "2026-12-12 13:55",
+   "by": "Kaivax",
+   "level": "C"
+  },
+  {
+   "id": 2447823,
+   "title": "WoW Forever Raid Items Update Incoming",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823",
+   "publishedUtc": "2026-12-12T01:35:53.901Z",
+   "publishedBj": "2026-12-12 09:35",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2447585,
+   "title": "Adjustments to Consumables are Now Live - December 11",
+   "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585",
+   "publishedUtc": "2026-12-11T22:06:43.198Z",
+   "publishedBj": "2026-12-12 06:06",
+   "by": "Kaivax",
+   "level": "A"
+  },
+  {
+   "id": 2446356,
+   "title": "WoW Forever Raid Adjustments – December 10",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356",
+   "publishedUtc": "2026-12-10T23:20:03.965Z",
+   "publishedBj": "2026-12-11 07:20",
+   "by": "Kaivax",
+   "level": "B"
+  },
+  {
+   "id": 2446059,
+   "title": "The WoW Forever Podcast: Episode 10 - Game Design and Development Philosophy",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059",
+   "publishedUtc": "2026-12-10T19:08:37.622Z",
+   "publishedBj": "2026-12-11 03:08",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2443604,
+   "title": "Darkmoon decks still cant be used?",
+   "url": "https://us.forums.blizzard.com/en/wow/t/darkmoon-decks-still-cant-be-used/2443604",
+   "publishedUtc": "2026-12-08T18:13:12.334Z",
+   "publishedBj": "2026-12-09 02:13",
+   "by": "Kaivax",
    "level": ""
   },
   {
@@ -40,12 +193,39 @@
    "level": "B"
   },
   {
+   "id": 2443444,
+   "title": "Character Gone",
+   "url": "https://us.forums.blizzard.com/en/wow/t/character-gone/2443444",
+   "publishedUtc": "2026-12-08T16:30:07.390Z",
+   "publishedBj": "2026-12-09 00:30",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
    "id": 2442908,
    "title": "Keybindings, Macros, CVars, and Edit Mode Settings Restoration Incoming – December 9",
    "url": "https://us.forums.blizzard.com/en/wow/t/keybindings-macros-cvars-and-edit-mode-settings-restoration-incoming-%E2%80%93-december-9/2442908",
    "publishedUtc": "2026-12-08T03:12:49.237Z",
    "publishedBj": "2026-12-08 11:12",
    "by": "Linxy",
+   "level": "C"
+  },
+  {
+   "id": 2439601,
+   "title": "Subscription Purchase Issue - December 4",
+   "url": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601",
+   "publishedUtc": "2026-12-05T02:01:39.324Z",
+   "publishedBj": "2026-12-05 10:01",
+   "by": "Kaivax",
+   "level": ""
+  },
+  {
+   "id": 2438971,
+   "title": "Class Tuning Incoming – December 4, 7",
+   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971",
+   "publishedUtc": "2026-12-04T19:36:20.793Z",
+   "publishedBj": "2026-12-05 03:36",
+   "by": "Kaivax",
    "level": "C"
   },
   {
@@ -56,6 +236,15 @@
    "publishedBj": "2026-12-04 02:02",
    "by": "Linxy",
    "level": ""
+  },
+  {
+   "id": 2437758,
+   "title": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758",
+   "publishedUtc": "2026-12-03T18:02:05.583Z",
+   "publishedBj": "2026-12-04 02:02",
+   "by": "Kaivax",
+   "level": "B"
   },
   {
    "id": 2437755,
@@ -121,247 +310,58 @@
    "level": "C"
   },
   {
-   "id": 2402937,
-   "title": "The Venomous Abyss Raid Tuning Incoming",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-venomous-abyss-raid-tuning-incoming/2402937",
-   "publishedUtc": "2026-11-06T00:24:25.895Z",
-   "publishedBj": "2026-11-06 08:24",
-   "by": "Linxy",
-   "level": "B"
-  },
-  {
-   "id": 2398542,
-   "title": "Bunmover needs work!",
-   "url": "https://us.forums.blizzard.com/en/wow/t/bunmover-needs-work/2398542",
-   "publishedUtc": "2026-11-02T02:17:25.700Z",
-   "publishedBj": "2026-11-02 10:17",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2390748,
-   "title": "Class Tuning Incoming - October 27",
-   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-october-27/2390748",
-   "publishedUtc": "2026-10-23T22:52:38.328Z",
-   "publishedBj": "2026-10-24 06:52",
-   "by": "Linxy",
+   "id": 2429074,
+   "title": "Alterac Valley Adjustments - November 25",
+   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074",
+   "publishedUtc": "2026-11-25T19:42:28.569Z",
+   "publishedBj": "2026-11-26 03:42",
+   "by": "Kaivax",
    "level": "C"
   },
   {
-   "id": 2387015,
-   "title": "Fabled Let Me Solo Him: Kindo'jan Achievement Extended an Additional Week",
-   "url": "https://us.forums.blizzard.com/en/wow/t/fabled-let-me-solo-him-kindojan-achievement-extended-an-additional-week/2387015",
-   "publishedUtc": "2026-10-19T18:37:05.481Z",
-   "publishedBj": "2026-10-20 02:37",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2383391,
-   "title": "Midnight: Echoes of the Worldcore PTR Development Notes",
-   "url": "https://us.forums.blizzard.com/en/wow/t/midnight-echoes-of-the-worldcore-ptr-development-notes/2383391",
-   "publishedUtc": "2026-10-15T18:47:41.388Z",
-   "publishedBj": "2026-10-16 02:47",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2382684,
-   "title": "World of Warcraft: Midnight Hotfixes - November 24",
-   "url": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-november-24/2382684",
-   "publishedUtc": "2026-10-15T00:53:57.565Z",
-   "publishedBj": "2026-10-15 08:53",
-   "by": "Linxy",
-   "level": "A"
-  },
-  {
-   "id": 2382565,
-   "title": "Fall through the floor death in the labyrinth of Kindo'jan",
-   "url": "https://us.forums.blizzard.com/en/wow/t/fall-through-the-floor-death-in-the-labyrinth-of-kindojan/2382565",
-   "publishedUtc": "2026-10-14T22:27:47.202Z",
-   "publishedBj": "2026-10-15 06:27",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2381701,
-   "title": "Valeera dying instantly since patch",
-   "url": "https://us.forums.blizzard.com/en/wow/t/valeera-dying-instantly-since-patch/2381701",
-   "publishedUtc": "2026-10-14T03:32:33.504Z",
-   "publishedBj": "2026-10-14 11:32",
-   "by": "Linxy",
+   "id": 2429007,
+   "title": "Balance Druid Adjustments - November 25",
+   "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007",
+   "publishedUtc": "2026-11-25T18:32:04.179Z",
+   "publishedBj": "2026-11-26 02:32",
+   "by": "Kaivax",
    "level": "C"
   },
   {
-   "id": 2381366,
-   "title": "What the World Sees",
-   "url": "https://us.forums.blizzard.com/en/wow/t/what-the-world-sees/2381366",
-   "publishedUtc": "2026-10-13T22:57:31.296Z",
-   "publishedBj": "2026-10-14 06:57",
-   "by": "Linxy",
+   "id": 2426335,
+   "title": "Lockbox exploit and economy hold heuristic",
+   "url": "https://us.forums.blizzard.com/en/wow/t/lockbox-exploit-and-economy-hold-heuristic/2426335",
+   "publishedUtc": "2026-11-23T01:58:06.573Z",
+   "publishedBj": "2026-11-23 09:58",
+   "by": "Kaivax",
    "level": ""
   },
   {
-   "id": 2381312,
-   "title": "Midnight: 12.1.5 Content Update -- Known Issues and Information",
-   "url": "https://us.forums.blizzard.com/en/wow/t/midnight-1215-content-update-known-issues-and-information/2381312",
-   "publishedUtc": "2026-10-13T22:08:50.422Z",
-   "publishedBj": "2026-10-14 06:08",
-   "by": "Linxy",
-   "level": "C"
-  },
-  {
-   "id": 2380548,
-   "title": "The Venomous Abyss Hall of Fame is Closing Soon",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-venomous-abyss-hall-of-fame-is-closing-soon/2380548",
-   "publishedUtc": "2026-10-12T23:36:17.255Z",
-   "publishedBj": "2026-10-13 07:36",
-   "by": "Linxy",
+   "id": 2424420,
+   "title": "Epic Mount Riding Skill",
+   "url": "https://us.forums.blizzard.com/en/wow/t/epic-mount-riding-skill/2424420",
+   "publishedUtc": "2026-11-21T07:09:08.838Z",
+   "publishedBj": "2026-11-21 15:09",
+   "by": "Kaivax",
    "level": ""
   },
   {
-   "id": 2380514,
-   "title": "Dungeon and Raid Tuning -- October 13",
-   "url": "https://us.forums.blizzard.com/en/wow/t/dungeon-and-raid-tuning-october-13/2380514",
-   "publishedUtc": "2026-10-12T22:43:51.575Z",
-   "publishedBj": "2026-10-13 06:43",
-   "by": "Linxy",
-   "level": "B"
-  },
-  {
-   "id": 2373623,
-   "title": "Incoming Ula'tek Raid Encounter Tuning - October 6",
-   "url": "https://us.forums.blizzard.com/en/wow/t/incoming-ulatek-raid-encounter-tuning-october-6/2373623",
-   "publishedUtc": "2026-10-06T02:44:12.639Z",
-   "publishedBj": "2026-10-06 10:44",
-   "by": "Linxy",
-   "level": "B"
-  },
-  {
-   "id": 2370266,
-   "title": "Incoming Class Tuning - October 6",
-   "url": "https://us.forums.blizzard.com/en/wow/t/incoming-class-tuning-october-6/2370266",
-   "publishedUtc": "2026-10-02T22:37:59.786Z",
-   "publishedBj": "2026-10-03 06:37",
-   "by": "Linxy",
-   "level": "C"
-  },
-  {
-   "id": 2354340,
-   "title": "Class Tuning Incoming -- September 22",
-   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-september-22/2354340",
-   "publishedUtc": "2026-09-18T23:03:10.710Z",
-   "publishedBj": "2026-09-19 07:03",
-   "by": "Linxy",
-   "level": "C"
-  },
-  {
-   "id": 2352531,
-   "title": "Midnight Season 2 PvP Rating Inflation Increased",
-   "url": "https://us.forums.blizzard.com/en/wow/t/midnight-season-2-pvp-rating-inflation-increased/2352531",
-   "publishedUtc": "2026-09-17T20:36:13.645Z",
-   "publishedBj": "2026-09-18 04:36",
-   "by": "Linxy",
+   "id": 2422535,
+   "title": "The WoW Forever Podcast: Episode 8 - Catching Up On Classes",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-8-catching-up-on-classes/2422535",
+   "publishedUtc": "2026-11-19T17:35:01.878Z",
+   "publishedBj": "2026-11-20 01:35",
+   "by": "Kaivax",
    "level": ""
   },
   {
-   "id": 2350346,
-   "title": "Season 1 Mythic+ 0.1% and 1% Rewards Arriving This Week",
-   "url": "https://us.forums.blizzard.com/en/wow/t/season-1-mythic-01-and-1-rewards-arriving-this-week/2350346",
-   "publishedUtc": "2026-09-15T17:33:47.394Z",
-   "publishedBj": "2026-09-16 01:33",
-   "by": "Linxy",
+   "id": 2419757,
+   "title": "Actions For Blackmaw Hold Abuse - November 17",
+   "url": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757",
+   "publishedUtc": "2026-11-17T18:38:11.809Z",
+   "publishedBj": "2026-11-18 02:38",
+   "by": "Kaivax",
    "level": ""
-  },
-  {
-   "id": 2349649,
-   "title": "Midnight Season 2 Trinket Tuning – September 22",
-   "url": "https://us.forums.blizzard.com/en/wow/t/midnight-season-2-trinket-tuning-%E2%80%93-september-22/2349649",
-   "publishedUtc": "2026-09-15T00:31:16.721Z",
-   "publishedBj": "2026-09-15 08:31",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2349528,
-   "title": "The Venomous Abyss Raid Tuning - September 15",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-venomous-abyss-raid-tuning-september-15/2349528",
-   "publishedUtc": "2026-09-14T22:22:11.956Z",
-   "publishedBj": "2026-09-15 06:22",
-   "by": "Linxy",
-   "level": "B"
-  },
-  {
-   "id": 2343549,
-   "title": "Week 3 of 3: Interrupts and dispels",
-   "url": "https://us.forums.blizzard.com/en/wow/t/week-3-of-3-interrupts-and-dispels/2343549",
-   "publishedUtc": "2026-09-01T15:40:49.017Z",
-   "publishedBj": "2026-09-01 23:40",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2342331,
-   "title": "Class Tuning Incoming – September 1",
-   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-september-1/2342331",
-   "publishedUtc": "2026-08-28T22:27:13.551Z",
-   "publishedBj": "2026-08-29 06:27",
-   "by": "Linxy",
-   "level": "C"
-  },
-  {
-   "id": 2336820,
-   "title": "Class Tuning Incoming – August 18",
-   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-august-18/2336820",
-   "publishedUtc": "2026-08-15T00:11:26.502Z",
-   "publishedBj": "2026-08-15 08:11",
-   "by": "Linxy",
-   "level": "C"
-  },
-  {
-   "id": 2336376,
-   "title": "World of Warcraft: Midnight Hotfixes - October 6",
-   "url": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-october-6/2336376",
-   "publishedUtc": "2026-08-14T00:43:01.937Z",
-   "publishedBj": "2026-08-14 08:43",
-   "by": "Linxy",
-   "level": "A"
-  },
-  {
-   "id": 2317325,
-   "title": "Repeating Sporefall, EXPLOIT?",
-   "url": "https://us.forums.blizzard.com/en/wow/t/repeating-sporefall-exploit/2317325",
-   "publishedUtc": "2026-06-17T21:38:53.251Z",
-   "publishedBj": "2026-06-18 05:38",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2316585,
-   "title": "Massive bug with new patch: Buffs and debuffs don't show",
-   "url": "https://us.forums.blizzard.com/en/wow/t/massive-bug-with-new-patch-buffs-and-debuffs-dont-show/2316585",
-   "publishedUtc": "2026-06-16T19:15:27.346Z",
-   "publishedBj": "2026-06-17 03:15",
-   "by": "Linxy",
-   "level": "C"
-  },
-  {
-   "id": 2316567,
-   "title": "The Grand Magister's Key-Cipher mob has a tag limit",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-grand-magisters-key-cipher-mob-has-a-tag-limit/2316567",
-   "publishedUtc": "2026-06-16T19:00:30.934Z",
-   "publishedBj": "2026-06-17 03:00",
-   "by": "Linxy",
-   "level": ""
-  },
-  {
-   "id": 2316170,
-   "title": "March on Quel’Danas Raid Tuning – June 16",
-   "url": "https://us.forums.blizzard.com/en/wow/t/march-on-quel%E2%80%99danas-raid-tuning-%E2%80%93-june-16/2316170",
-   "publishedUtc": "2026-06-15T21:40:10.868Z",
-   "publishedBj": "2026-06-16 05:40",
-   "by": "Linxy",
-   "level": "B"
   }
  ]
 }
